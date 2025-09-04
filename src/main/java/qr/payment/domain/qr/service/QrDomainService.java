@@ -1,7 +1,6 @@
 package qr.payment.domain.qr.service;
 
 import lombok.RequiredArgsConstructor;
-import org.springframework.transaction.annotation.Transactional;
 import qr.payment.domain.qr.entity.MpmQrOrder;
 import qr.payment.domain.qr.entity.QrInformation;
 import qr.payment.domain.qr.port.QrApiPort;
