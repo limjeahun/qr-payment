@@ -1,4 +1,4 @@
-package qr.payment.domain.log.repository;
+package qr.payment.application.log.port.out;
 
 import qr.payment.domain.log.entity.ApiLog;
 

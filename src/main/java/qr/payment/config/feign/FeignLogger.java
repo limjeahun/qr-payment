@@ -8,7 +8,7 @@ import lombok.RequiredArgsConstructor;
 import feign.Logger;
 import lombok.extern.slf4j.Slf4j;
 import qr.payment.domain.log.entity.ApiLog;
-import qr.payment.domain.log.repository.ApiLogRepository;
+import qr.payment.application.log.port.out.ApiLogRepository;
 
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;

@@ -4,7 +4,7 @@ import jakarta.persistence.EntityExistsException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;
 import qr.payment.domain.payment.document.PaymentInfo;
-import qr.payment.domain.payment.repository.PaymentReadRepository;
+import qr.payment.application.payment.port.out.PaymentReadRepository;
 
 import java.util.List;
 

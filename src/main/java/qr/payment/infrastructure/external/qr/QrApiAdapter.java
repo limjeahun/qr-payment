@@ -5,7 +5,7 @@ import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;
 import qr.payment.domain.qr.entity.MpmQrOrder;
-import qr.payment.domain.qr.port.QrApiPort;
+import qr.payment.application.qr.port.out.QrApiPort;
 import qr.payment.infrastructure.external.qr.dto.request.OrderInquiryRequest;
 import qr.payment.infrastructure.external.qr.dto.response.OrderInquiryResponse;
 

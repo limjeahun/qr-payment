@@ -1,4 +1,4 @@
-package qr.payment.application.events.handler;
+package qr.payment.infrastructure.events.publisher;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -7,8 +7,8 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor;
 import org.springframework.stereotype.Component;
-import qr.payment.application.events.EventWrapper;
-import qr.payment.application.payment.port.PaymentEventPublisher;
+import qr.payment.application.events.dto.EventWrapper;
+import qr.payment.application.payment.port.out.PaymentEventPublisher;
 import qr.payment.domain.payment.document.PaymentInfo;
 import qr.payment.domain.payment.entity.MpmApprovalPayment;
 import qr.payment.domain.payment.entity.MpmPrePayment;
@@ -19,7 +19,7 @@ import java.util.concurrent.CompletableFuture;
 @Slf4j
 @Component
 @RequiredArgsConstructor
-public class PaymentEventAsyncHandler implements PaymentEventPublisher {
+public class RedisPaymentEventPublisher implements PaymentEventPublisher {
     private final RedisTemplate<String, Object> redisTemplate;
     private final ObjectMapper objectMapper;
     private final ThreadPoolTaskExecutor ioBoundExecutor;

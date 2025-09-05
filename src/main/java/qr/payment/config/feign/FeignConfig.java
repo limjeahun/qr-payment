@@ -6,7 +6,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.cloud.openfeign.EnableFeignClients;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import qr.payment.domain.log.repository.ApiLogRepository;
+import qr.payment.application.log.port.out.ApiLogRepository;
 
 @EnableFeignClients(basePackages = "qr.payment.infrastructure.external")
 @Configuration

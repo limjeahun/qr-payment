@@ -2,8 +2,8 @@ package qr.payment.config.qr;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import qr.payment.domain.qr.port.QrApiPort;
-import qr.payment.domain.qr.repository.QrRepository;
+import qr.payment.application.qr.port.out.QrApiPort;
+import qr.payment.application.qr.port.out.QrRepository;
 import qr.payment.domain.qr.service.QrDomainService;
 
 

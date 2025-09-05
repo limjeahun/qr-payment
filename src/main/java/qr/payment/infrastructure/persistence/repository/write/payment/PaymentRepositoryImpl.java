@@ -4,13 +4,11 @@ import jakarta.persistence.EntityExistsException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;
 import qr.payment.domain.payment.constants.Currency;
-import qr.payment.domain.payment.document.PaymentInfo;
 import qr.payment.domain.payment.entity.MpmApprovalPayment;
 import qr.payment.domain.payment.entity.MpmPrePayment;
 import qr.payment.domain.payment.entity.MpmPrePaymentId;
 import qr.payment.domain.payment.entity.QrPaymentFees;
-import qr.payment.domain.payment.repository.PaymentRepository;
-import qr.payment.infrastructure.persistence.repository.read.payment.PaymentInfoReadRepository;
+import qr.payment.application.payment.port.out.PaymentRepository;
 
 import java.time.LocalDate;
 import java.util.List;

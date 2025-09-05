@@ -1,4 +1,4 @@
-package qr.payment.application.events.handler;
+package qr.payment.application.events.port.in;
 
 public interface EventHandler {
     boolean canHandle(String eventType); // 이 핸들러가 처리할 수 있는 이벤트 타입인지 확인

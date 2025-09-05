@@ -3,8 +3,8 @@ package qr.payment.domain.qr.service;
 import lombok.RequiredArgsConstructor;
 import qr.payment.domain.qr.entity.MpmQrOrder;
 import qr.payment.domain.qr.entity.QrInformation;
-import qr.payment.domain.qr.port.QrApiPort;
-import qr.payment.domain.qr.repository.QrRepository;
+import qr.payment.application.qr.port.out.QrApiPort;
+import qr.payment.application.qr.port.out.QrRepository;
 import qr.payment.domain.qr.value.QrScanSpec;
 import qr.payment.presentation.common.exception.BusinessException;
 

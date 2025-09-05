@@ -5,7 +5,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import qr.payment.domain.qr.entity.MpmQrOrder;
-import qr.payment.domain.qr.port.QrApiPort;
+import qr.payment.application.qr.port.out.QrApiPort;
 
 import java.math.BigDecimal;
 import java.util.Optional;

@@ -1,8 +1,7 @@
-package qr.payment.domain.payment.repository;
+package qr.payment.application.payment.port.out;
 
 
 import qr.payment.domain.payment.constants.Currency;
-import qr.payment.domain.payment.document.PaymentInfo;
 import qr.payment.domain.payment.entity.MpmApprovalPayment;
 import qr.payment.domain.payment.entity.MpmPrePayment;
 import qr.payment.domain.payment.entity.MpmPrePaymentId;
