@@ -15,8 +15,8 @@ import org.springframework.test.web.servlet.ResultActions;
 import qr.payment.domain.qr.constants.MerchantQrType;
 import qr.payment.domain.qr.constants.OrderStatus;
 import qr.payment.domain.qr.entity.MpmQrOrder;
-import qr.payment.domain.qr.port.QrApiPort;
-import qr.payment.domain.qr.repository.QrRepository;
+import qr.payment.application.qr.port.out.QrApiPort;
+import qr.payment.application.qr.port.out.QrRepository;
 import qr.payment.presentation.qr.request.QrScanRequest;
 
 import java.math.BigDecimal;

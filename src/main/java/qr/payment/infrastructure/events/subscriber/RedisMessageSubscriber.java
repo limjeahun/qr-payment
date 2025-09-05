@@ -3,8 +3,8 @@ package qr.payment.infrastructure.events.subscriber;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;
-import qr.payment.application.events.EventWrapper;
-import qr.payment.application.events.handler.EventHandler;
+import qr.payment.application.events.dto.EventWrapper;
+import qr.payment.application.events.port.in.EventHandler;
 
 import java.util.List;
 

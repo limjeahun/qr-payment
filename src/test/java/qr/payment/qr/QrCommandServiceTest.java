@@ -15,20 +15,14 @@ import qr.payment.application.qr.dto.QrScanResult;
 import qr.payment.domain.qr.constants.MerchantQrType;
 import qr.payment.domain.qr.constants.OrderStatus;
 import qr.payment.domain.qr.entity.MpmQrOrder;
-import qr.payment.domain.qr.entity.QrInformation;
-import qr.payment.domain.qr.port.QrApiPort;
-import qr.payment.domain.qr.repository.QrRepository;
 import qr.payment.domain.qr.service.QrDomainService;
 import qr.payment.presentation.common.exception.BusinessException;
 
 import java.math.BigDecimal;
-import java.util.Optional;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.BDDMockito.given;
-import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 
 /**

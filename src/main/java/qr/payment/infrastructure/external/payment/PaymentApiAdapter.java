@@ -7,7 +7,7 @@ import org.springframework.stereotype.Component;
 import qr.payment.domain.payment.constants.Currency;
 import qr.payment.domain.payment.entity.MpmApprovalPayment;
 import qr.payment.domain.payment.entity.MpmPrePayment;
-import qr.payment.domain.payment.port.PaymentApiPort;
+import qr.payment.application.payment.port.out.PaymentApiPort;
 import qr.payment.domain.payment.value.AssetInfo;
 import qr.payment.domain.payment.value.ExchangeRateInfo;
 import qr.payment.domain.qr.entity.MpmQrOrder;

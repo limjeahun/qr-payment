@@ -4,7 +4,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;
 import qr.payment.domain.qr.entity.MpmQrOrder;
 import qr.payment.domain.qr.entity.QrInformation;
-import qr.payment.domain.qr.repository.QrRepository;
+import qr.payment.application.qr.port.out.QrRepository;
 import qr.payment.presentation.common.exception.BusinessException;
 
 @Repository

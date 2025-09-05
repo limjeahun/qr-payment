@@ -4,7 +4,7 @@ import jakarta.persistence.EntityExistsException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;
 import qr.payment.domain.log.entity.ApiLog;
-import qr.payment.domain.log.repository.ApiLogRepository;
+import qr.payment.application.log.port.out.ApiLogRepository;
 
 @Repository
 @RequiredArgsConstructor

@@ -2,7 +2,10 @@ package qr.payment.domain.payment.document;
 
 
 
+import lombok.AccessLevel;
+import lombok.Builder;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.redis.core.RedisHash;
 import org.springframework.data.redis.core.index.Indexed;
@@ -13,24 +16,25 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 @Getter
+@Builder(access = AccessLevel.PRIVATE)
 @RedisHash("paymentInfo") // Redis의 Key-Value 형식에서 keyspace(일종의 테이블명)를 지정
 public class PaymentInfo {
     @Id // 이 필드가 Redis Key의 일부가 됨
-    private String approvalId;
-    private String paymentId;
-    private Long orderId;
+    private final String approvalId;
+    private final String paymentId;
+    private final Long orderId;
     @Indexed
-    private String memberId;
-    private String merchantId;
-    private String orderName;
-    private BigDecimal finalKrwAmount;
-    private BigDecimal amount;
-    private Currency currency;
-    private BigDecimal externalFee;
-    private BigDecimal internalFee;
-    private ApprovalStatus approvalStatus;
+    private final String memberId;
+    private final String merchantId;
+    private final String orderName;
+    private final BigDecimal finalKrwAmount;
+    private final BigDecimal amount;
+    private final Currency currency;
+    private final BigDecimal externalFee;
+    private final BigDecimal internalFee;
+    private final ApprovalStatus approvalStatus;
     @Indexed
-    private LocalDateTime createdAt;
+    private final LocalDateTime createdAt;
 
 
     public static PaymentInfo create(
@@ -47,21 +51,21 @@ public class PaymentInfo {
             BigDecimal internalFee,
             ApprovalStatus approvalStatus
     ){
-        PaymentInfo paymentInfo = new PaymentInfo();
-        paymentInfo.approvalId = approvalId;
-        paymentInfo.paymentId = paymentId;
-        paymentInfo.orderId = orderId;
-        paymentInfo.memberId = memberId;
-        paymentInfo.merchantId = merchantId;
-        paymentInfo.orderName = orderName;
-        paymentInfo.finalKrwAmount = finalKrwAmount;
-        paymentInfo.amount = amount;
-        paymentInfo.currency = currency;
-        paymentInfo.externalFee = externalFee;
-        paymentInfo.internalFee = internalFee;
-        paymentInfo.approvalStatus = approvalStatus;
-        paymentInfo.createdAt = LocalDateTime.now();
-        return paymentInfo;
+        return PaymentInfo.builder()
+                .approvalId(approvalId)
+                .paymentId(paymentId)
+                .orderId(orderId)
+                .memberId(memberId)
+                .merchantId(merchantId)
+                .orderName(orderName)
+                .finalKrwAmount(finalKrwAmount)
+                .amount(amount)
+                .currency(currency)
+                .externalFee(externalFee)
+                .internalFee(internalFee)
+                .approvalStatus(approvalStatus)
+                .createdAt(LocalDateTime.now())
+                .build();
     }
 
 

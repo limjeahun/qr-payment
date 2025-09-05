@@ -6,7 +6,7 @@ import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.data.redis.core.RedisTemplate;
 import org.springframework.stereotype.Component;
-import qr.payment.application.events.handler.EventHandler;
+import qr.payment.application.events.port.in.EventHandler;
 import qr.payment.domain.payment.document.PaymentInfo;
 import qr.payment.infrastructure.persistence.repository.read.payment.PaymentInfoReadRepository;
 

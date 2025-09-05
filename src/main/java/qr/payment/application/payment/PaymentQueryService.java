@@ -5,7 +5,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 import qr.payment.application.payment.dto.PaymentInfoResult;
 import qr.payment.domain.payment.document.PaymentInfo;
-import qr.payment.domain.payment.repository.PaymentReadRepository;
+import qr.payment.application.payment.port.out.PaymentReadRepository;
 
 import java.util.List;
 

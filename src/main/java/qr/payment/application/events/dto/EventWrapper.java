@@ -1,4 +1,4 @@
-package qr.payment.application.events;
+package qr.payment.application.events.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

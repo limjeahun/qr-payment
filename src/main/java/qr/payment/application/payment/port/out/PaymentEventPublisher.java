@@ -1,4 +1,4 @@
-package qr.payment.application.payment.port;
+package qr.payment.application.payment.port.out;
 
 import qr.payment.domain.payment.entity.MpmApprovalPayment;
 import qr.payment.domain.payment.entity.MpmPrePayment;

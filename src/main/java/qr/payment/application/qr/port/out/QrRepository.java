@@ -1,4 +1,4 @@
-package qr.payment.domain.qr.repository;
+package qr.payment.application.qr.port.out;
 
 import qr.payment.domain.qr.entity.MpmQrOrder;
 import qr.payment.domain.qr.entity.QrInformation;

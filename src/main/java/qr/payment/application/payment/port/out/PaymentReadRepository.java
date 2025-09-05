@@ -1,4 +1,4 @@
-package qr.payment.domain.payment.repository;
+package qr.payment.application.payment.port.out;
 
 
 import qr.payment.domain.payment.document.PaymentInfo;
